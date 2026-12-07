@@ -14,8 +14,8 @@ An online shop shows its old checkout page to 5,000 visitors and a new one to 5,
 - New page: 275 purchases (5.5%)
 
 The new page looks better. But if you run the **same** old page twice on two groups of 5,000
-visitors, the counts will usually still differ by around 15 to 30 purchases, only by chance.
-So a difference of 25 purchases may mean nothing. Without statistics you cannot tell.
+visitors, the two purchase counts will differ by 15 or more about half the time, and by 30 or
+more about 1 time in 6, only by chance. So a difference of 25 purchases may mean nothing. Without statistics you cannot tell.
 
 ## What goes wrong without it
 
